@@ -199,3 +199,34 @@ footer p {
         margin: 20px auto;
     }
 }
+
+/* ARTICLE SECTION */
+
+.my-article {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 35px;
+    background-color: #f8f5f2;
+    border-radius: 12px;
+}
+
+.my-article h2 {
+    text-align: center;
+    color: #1c6b8c;
+    margin-bottom: 25px;
+}
+
+.my-article p {
+    line-height: 1.8;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+/* RESPONSIVE ARTICLE */
+
+@media (max-width: 768px) {
+    .my-article {
+        padding: 20px;
+        margin: 20px 15px;
+    }
+}
