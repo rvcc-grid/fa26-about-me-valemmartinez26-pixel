@@ -314,3 +314,28 @@ align-items: center;
         margin-left: 0;
     }
 }
+/* Embedded Video */
+
+#video {
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+#video figure {
+    margin: 0 auto;
+    max-width: 800px;
+}
+
+#myVideo {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 12px;
+    margin: 0 auto;
+}
+
+#video figcaption {
+    margin-top: 1rem;
+    text-align: center;
+}
