@@ -1,0 +1,91 @@
+/* Make scrolling smooth */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Remove body padding */
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* Add padding back to main */
+main {
+    padding: 1rem;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #A7C9ED;
+    color: #183B56;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 1rem;
+}
+
+.logo-img {
+    width: 60px;
+    height: auto;
+}
+
+.logo-title {
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+/* Navigation list */
+.navbar-links ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-align: center;
+}
+
+/* Navigation links */
+.navbar-links a {
+    color: #183B56;
+    padding: 1rem 1.25rem;
+    text-decoration: none;
+    display: block;
+    font-size: 1.1rem;
+}
+
+/* Hover effect */
+.navbar-links a:hover,
+.navbar-links a:focus {
+    background-color: #183B56;
+    color: white;
+    border-radius: 10px;
+}
+/* Header layout */
+header {
+    padding: 0;
+    display: block;
+}
+
+.navbar {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Media query for wide screens */
+@media screen and (min-width: 60rem) {
+    .navbar {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 0 2rem;
+    }
+
+    .navbar-links ul {
+        display: flex;
+        align-items: center;
+    }
+}

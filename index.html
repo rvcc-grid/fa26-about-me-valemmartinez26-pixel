@@ -10,14 +10,28 @@
 <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="css/style.css">
-
+<link rel="stylesheet" href="css/nav.css">
 
 </head>
 <body>
     <header>
-        <img src="bob.svg" alt="blue origami logo">
-        <h1>WEB DEV 1</h1>
-    </header>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="bob.svg" class="logo-img" alt="blue origami logo">
+            <h1 class="logo-title">WEB DEV 1</h1>
+        </div>
+
+        <div class="navbar-links">
+            <ul>
+                <li><a href="#bio" class="nav-links">Bio</a></li>
+                <li><a href="#gallery" class="nav-links">Gallery</a></li>
+                <li><a href="#lit" class="nav-links">Blog</a></li>
+                <li><a href="#contact" class="nav-links">Contact Me</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+       
 
     <main>
 
@@ -31,7 +45,7 @@
         </div>
 </section>
 
-<section>
+<section id="bio">
 <div>
     <p>I want to be a great IT proffesional, that helps other women in the tech idustry</p>
 </div>
@@ -48,7 +62,7 @@
     </ul>
 </section>
 
-<section class="gallery">
+<section class="gallery" id="gallery">
     <h2>My Photo Gallery</h2>
     <hr>
 
