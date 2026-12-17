@@ -95,12 +95,75 @@
 
 <p>Alice opened the door and found that it led into a small passage, not much larger than a rat-hole: she knelt down and looked along the passage into the loveliest garden you ever saw. How she longed to get out of that dark hall, and wander about among those beds of bright flowers and those cool fountains, but she could not even get her head through the doorway.</p></div>
 </article>
+<section id="contact">
+    <h2>Contact Me</h2>
 
+   <form action="https://api.web3forms.com/submit" method="POST">
+
+    <input type="hidden" name="access_key"
+           value="d8f0b40f-ebfd-47b3-afc7-5a3563220df0">
+
+    <input type="hidden" name="subject"
+           value="New message from my About Me page">
+
+    <input type="hidden" name="redirect"
+           value="https://rvcc-grid.github.io/fa26-about-me-valemmartinez26-pixel/thanks.html">
+        <fieldset>
+            <legend>Contact Form</legend>
+
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter your name" required>
+
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone"
+                   placeholder="Enter your phone number">
+
+            <label for="phone-type">Phone Type</label>
+            <select id="phone-type" name="phone_type">
+                <option value="">Select phone type</option>
+                <option value="mobile">Mobile</option>
+                <option value="home">Home</option>
+                <option value="work">Work</option>
+            </select>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5"
+                      placeholder="Write your message"></textarea>
+
+            <p>Would you like a follow-up?</p>
+
+            <ul class="follow-up">
+                <li>
+                    <label>
+                        <input type="radio" name="followup" value="yes">
+                        Yes
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="radio" name="followup" value="no">
+                        No
+                    </label>
+                </li>
+            </ul>
+
+            <div data-class="h-captcha" data-captcha="true"></div>
+
+            <button type="submit">Send Message</button>
+
+        </fieldset>
+    </form>
+</section>
 </main>  
 
 <footer>
     <p>&copy; 2026 Valentina Martinez. All rights reserved.</p>
 </footer>
-
+<script src="https://web3forms.com/client/script.js" async defer></script>
 </body>
 </html>
