@@ -339,3 +339,180 @@ align-items: center;
     margin-top: 1rem;
     text-align: center;
 }
+/* Personal profile photograph */
+.profile-photo {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid var(--pastel-blue);
+    max-width: 100%;
+}
+/* Gallery hover effects */
+.gallery img {
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+@media (hover: hover) {
+    .gallery img:hover {
+        transform: scale(1.04);
+        box-shadow: 0 8px 20px rgba(23, 61, 88, 0.25);
+    }
+}
+
+/* Accessibility: reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .gallery img {
+        transition: none;
+    }
+
+    .gallery img:hover {
+        transform: none;
+    }
+}
+/* Final project blog styling */
+.my-article {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    box-sizing: border-box;
+}
+
+.my-article p {
+    text-align: left;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.my-article h3 {
+    color: var(--ocean-blue);
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+/* CSS code example */
+.my-article pre {
+    background-color: var(--dark-blue);
+    color: var(--light-blue);
+    padding: 20px;
+    border-radius: 10px;
+    overflow-x: auto;
+    text-align: left;
+}
+
+.my-article code {
+    font-family: monospace;
+    font-size: 14px;
+}
+
+/* Interactive hover demonstration */
+.hover-demo {
+    text-align: center;
+    margin: 30px auto;
+}
+
+.hover-demo img {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+@media (hover: hover) {
+    .hover-demo img:hover {
+        transform: scale(1.04);
+        box-shadow: 0 8px 20px rgba(23, 61, 88, 0.25);
+    }
+}
+
+.hover-demo figcaption {
+    margin-top: 15px;
+    font-style: italic;
+}
+
+.my-article a {
+    color: var(--ocean-blue);
+    text-decoration: underline;
+}
+
+/* Mobile blog layout */
+@media (max-width: 600px) {
+    .my-article {
+        margin: 20px 10px;
+        padding: 20px;
+    }
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .hover-demo img {
+        transition: none;
+    }
+
+    .hover-demo img:hover {
+        transform: none;
+    }
+}
+/* Final blog single-column layout */
+article.my-article {
+    column-count: 1;
+    column-width: auto;
+    width: 95%;
+    max-width: 900px;
+}
+
+.my-article h2 {
+    font-size: 32px;
+    text-align: center;
+}
+
+.my-article h3 {
+    font-size: 24px;
+}
+
+.my-article p {
+    font-size: 18px;
+}
+/* Hobbies section improvements */
+.hobbies p {
+    max-width: 850px;
+    margin: 20px auto;
+    line-height: 1.8;
+    text-align: left;
+}
+/* About Me section improvements */
+#bio {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 40px 30px;
+    box-sizing: border-box;
+}
+
+#bio h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#bio p {
+    max-width: 850px;
+    margin: 0 auto 24px;
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: left;
+}
+
+@media screen and (max-width: 768px) {
+    #bio {
+        margin: 20px 15px;
+        padding: 25px 20px;
+    }
+
+    #bio p {
+        font-size: 16px;
+    }
+}

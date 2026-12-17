@@ -11,16 +11,18 @@
 
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/nav.css">
-
+<link rel="icon" type="image/svg+xml" href="logo.svg">
 </head>
 <body>
     <header>
     <nav class="navbar">
         <div class="logo">
-            <img src="bob.svg" class="logo-img" alt="blue origami logo">
+            <img src="logo.svg" class="logo-img" alt="Valentina Martinez personal logo">
             <h1 class="logo-title">WEB DEV 1</h1>
         </div>
-
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        &#9776;
+    </button>
         <div class="navbar-links">
             <ul>
                 <li><a href="#bio" class="nav-links">Bio</a></li>
@@ -36,7 +38,7 @@
     <main>
 
 <section> 
-        <img src="avataaars.png" alt="Profile picture">
+        <img src="valentina.jpg" alt="Portrait of Valentina Martinez" class="profile-photo">
 
         <div>
             <p> Valentina Martinez</p>
@@ -45,20 +47,71 @@
         </div>
 </section>
 
+<!-- Biography section -->
 <section id="bio">
-<div>
-    <p>I want to be a great IT proffesional, that helps other women in the tech idustry</p>
-</div>
+    <h2>About Me</h2>
 
+    <div>
+        <p>My name is Valentina Martinez, and I was originally born and 
+        raised in Bogota, Colombia. I am currently studying
+        Information Technology at Raritan Valley Community
+        College. Being a first-generation college student
+        has been a challenging but meaningful experience.
+        I am constantly learning how to navigate college
+        while balancing my personal life, education, and
+        professional responsibilities.</p>
 
+        <p>I currently work at Apple, where I have had the
+        opportunity to learn more about technology, customer
+        service, and communication. This experience has
+        motivated me to continue growing professionally
+        and explore different opportunities within the
+        technology industry.</p>
 
+        <p>One of my biggest goals is to become a successful
+        IT professional and help other women find their
+        place in the technology industry. As a Latina woman
+        studying in a field where men are often the
+        majority, I understand the importance of having
+        support, guidance, and opportunities. I want to
+        become someone who can inspire others to pursue
+        their goals regardless of the challenges they
+        may face.</p>
+
+        <p>My Colombian background is an important part
+        of my identity. It has influenced my values,
+        personality, and the way I connect with others.
+        I wanted this website to reflect that connection
+        through its colors and personal design.</p>
+    </div>
 </section>
+
+<!-- Hobbies and interests section -->
 <section class="hobbies">
-    <h2>My Hobbies & Interests</h2>
+    <h2>My Hobbies &amp; Interests</h2>
+
+    <p>Outside of school and work, I enjoy spending time
+    with the people I love. My family and friends are
+    an important part of my life, and I appreciate
+    creating memories with them.</p>
+
+    <p>I also love animals and enjoy taking care of my
+    dog and cat. Spending time with them helps me relax
+    after busy days. Photography and traveling are
+    other interests of mine because they allow me to
+    explore new places, experience different cultures,
+    and capture meaningful moments.</p>
+
+    <p>I enjoy creative activities, especially those
+    that allow me to combine technology with design.
+    Creating this website has been a great opportunity
+    to express my personality while developing new
+    technical skills.</p>
+
     <ul>
-        <li>Spending time with my loved ones</li>
-        <li>Taking care of my pets</li>
-        <li>Photography and traveling</li>
+        <li>I love soccer, and spending time watching it and playing it as well</li>
+        <li>enjoy finding new dishes and their culture behind them</li>
+        <li>love music and attending concerts</li>
     </ul>
 </section>
 
@@ -101,13 +154,161 @@
         </figcaption>
     </figure>
 </section>
-<article class="my-article">
-    <h2>Alice's Adventures in Wonderland</h2>
-   <div id="lit"><p>The Caterpillar and Alice looked at each other for some time in silence: at last the Caterpillar took the hookah out of its mouth, and addressed her in a languid, sleepy voice. 'Who are you?' said the Caterpillar. This was not an encouraging opening for a conversation. Alice replied, rather shyly, 'I—I hardly know, sir, just at present—at least I know who I was when I got up this morning, but I think I must have been changed several times since then.'</p>
+<!-- Final project blog -->
+<article class="my-article" id="lit">
 
-<p>So she was considering in her own mind (as well as she could, for the hot day made her feel very sleepy and stupid), whether the pleasure of making a daisy-chain would be worth the trouble of getting up and picking the daisies, when suddenly a White Rabbit with pink eyes ran close by her.</p>
+    <h2>Image Hover Effects in Web Design</h2>
+    <p>By Valentina Martinez</p>
 
-<p>Alice opened the door and found that it led into a small passage, not much larger than a rat-hole: she knelt down and looked along the passage into the loveliest garden you ever saw. How she longed to get out of that dark hall, and wander about among those beds of bright flowers and those cool fountains, but she could not even get her head through the doorway.</p></div>
+    <h3>Introduction</h3>
+
+    <p>Web development is not only about creating websites
+    that display information. It is also about creating
+    experiences that encourage users to interact with
+    digital content. One technique that I found interesting
+    during my Web Development course is image hover effects.
+    These effects allow images to change their appearance
+    when a user moves the mouse over them. Although they
+    may seem like a small detail, they can make a website
+    feel more interactive, modern, and visually appealing.</p>
+
+    <h3>What Are Image Hover Effects?</h3>
+
+    <p>Image hover effects are visual changes that occur
+    when a pointing device moves over an image. CSS provides
+    a pseudo-class called :hover that allows developers
+    to apply different styles during this interaction.
+    According to MDN Web Docs, the hover pseudo-class
+    matches an element when a user interacts with it
+    using a pointing device.</p>
+
+    <p>Developers can use hover effects to change the
+    size, opacity, color, position, or shadow of an image.
+    These changes can provide visual feedback and make
+    certain elements stand out without requiring
+    JavaScript.</p>
+
+    <h3>CSS Transitions and Transformations</h3>
+
+    <p>Two important CSS properties used to create image
+    hover effects are transition and transform. The
+    transition property allows changes between CSS
+    values to happen gradually instead of immediately.
+    This creates a smoother and more natural experience
+    for the visitor.</p>
+
+    <p>The transform property allows developers to
+    modify the appearance of an element by scaling,
+    rotating, translating, or skewing it. For my
+    personal website, I selected the scale function
+    because I wanted my photographs to become slightly
+    larger when visitors move their mouse over them.</p>
+
+    <h3>Example of CSS Code</h3>
+
+    <pre><code>
+.gallery img {
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 8px 20px rgba(23, 61, 88, 0.25);
+}
+    </code></pre>
+
+    <p>In this example, the image increases to 104 percent
+    of its original size. The transition lasts 0.3 seconds,
+    which makes the movement smooth without creating
+    an unnecessarily long animation. I also included
+    a shadow using the dark blue color from my website's
+    Colombian Caribbean color palette.</p>
+
+    <h3>Interactive Visual Example</h3>
+
+    <figure class="hover-demo">
+        <img src="valentina.jpg"
+             alt="Personal photograph demonstrating a CSS hover effect">
+        <figcaption>
+            Move your mouse over the image to see
+            the hover effect.
+        </figcaption>
+    </figure>
+
+    <h3>Responsive Design and Accessibility</h3>
+
+    <p>One important consideration when implementing
+    hover effects is that not every device uses a mouse.
+    Smartphones and tablets primarily use touchscreens,
+    which means that hover interactions may behave
+    differently depending on the device.</p>
+
+    <p>To address this issue, developers can use the
+    hover media feature to determine whether the primary
+    input device supports hovering. This helps prevent
+    unnecessary interactions on touchscreen devices.
+    Important information should always remain available,
+    even when the visitor cannot use a hover effect.</p>
+
+    <p>Accessibility is another important consideration.
+    Some users may experience discomfort when websites
+    contain excessive movement or animations. The
+    prefers-reduced-motion media feature allows developers
+    to respect a user's preference for reduced motion.
+    I included this feature in my gallery to make the
+    experience more accessible.</p>
+
+    <h3>My Experience Implementing Hover Effects</h3>
+
+    <p>While developing my personal website, I wanted
+    my photo gallery to feel more engaging without
+    changing its original design. I decided to use
+    a subtle scaling effect combined with a shadow.
+    This allowed me to maintain my original color
+    palette while adding an interactive feature.</p>
+
+    <p>This project helped me understand how small CSS
+    changes can improve the overall appearance of a
+    website. It also taught me that web developers
+    must consider functionality, accessibility, and
+    responsive design instead of focusing exclusively
+    on visual appearance.</p>
+
+    <h3>Conclusion</h3>
+
+    <p>Image hover effects are a useful technique for
+    creating interactive websites. They can be implemented
+    using relatively simple CSS properties and can
+    improve the visual experience when used appropriately.
+    As an Information Technology student, learning
+    these techniques has helped me understand the
+    relationship between design and technology. I hope
+    to continue developing these skills and applying
+    them to future web development projects.</p>
+
+    <h3>References</h3>
+
+    <ul>
+        <li>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/:hover">
+                MDN Web Docs - CSS Hover
+            </a>
+        </li>
+
+        <li>
+            <a href="https://www.w3schools.com/css/css3_transitions.asp">
+                W3Schools - CSS Transitions
+            </a>
+        </li>
+
+        <li>
+            <a href="https://web.dev/articles/prefers-reduced-motion">
+                web.dev - Prefers Reduced Motion
+            </a>
+        </li>
+    </ul>
+
 </article>
 <section id="contact">
     <h2>Contact Me</h2>
@@ -179,5 +380,14 @@
     <p>&copy; 2026 Valentina Martinez. All rights reserved.</p>
 </footer>
 <script src="https://web3forms.com/client/script.js" async defer></script>
+<script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navbarLinks = document.querySelector('.navbar-links');
+
+    menuToggle.addEventListener('click', () => {
+        const isOpen = navbarLinks.classList.toggle('active');
+        menuToggle.setAttribute('aria-expanded', isOpen);
+    });
+</script>
 </body>
 </html>
